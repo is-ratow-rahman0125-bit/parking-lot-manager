@@ -1,15 +1,15 @@
 package com.parking;
 
+import com.parking.ui.MainView;
 import javafx.application.Application;
 import javafx.scene.Scene;
-import javafx.scene.control.Label;
 import javafx.stage.Stage;
 
 public class App extends Application {
     @Override
     public void start(Stage stage) {
-        stage.setScene(new Scene(new Label("Parking Lot Manager works!"), 400, 200));
         stage.setTitle("Parking Lot Manager");
+        stage.setScene(new Scene(new MainView(), 650, 500));
         stage.show();
     }
 
